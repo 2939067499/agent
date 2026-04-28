@@ -1,0 +1,99 @@
+# 可选模型提供商
+model-provider:
+  - siliconflow
+  - openai
+  - dashscope
+  - ark
+  - ollama
+
+# 项目默认使用的模型和嵌入模型配置
+# default-model:
+#   model-provider: siliconflow
+#   model: Qwen/Qwen3-32B
+default-model:
+  model-provider: ollama
+  model: qwen2.5:7b
+
+default-embedding-model:
+  model-provider: ollama
+  model: bge-m3:latest
+  dimension: 1024
+
+# embedding-model:
+#   model-provider: siliconflow
+#   model: Qwen/Qwen3-Embedding-8B
+#   dimension: 1024
+embedding-model:
+  model-provider: ollama
+  model: bge-m3:latest
+  dimension: 1024
+
+# 项目模块具体使用的模型和嵌入模型配置（可选）
+search-model:
+  model-provider: ollama
+  model: qwen2.5:7b
+
+reading-model:
+  model-provider: ollama
+  model: qwen2.5:7b
+
+writing-model:
+  model-provider: ollama
+  model: qwen2.5:7b
+
+subanalyse-cluster-model:
+  model-provider: ollama
+  model: qwen2.5:7b
+
+subanalyse-deep-analyse-model:
+  model-provider: ollama
+  model: qwen2.5:7b
+
+subanalyse-global-analyse-model:
+  model-provider: ollama
+  model: qwen2.5:7b
+
+subwriting-writing-director-model:
+  model-provider: ollama
+  model: qwen2.5:7b
+
+subwriting-writing-model:
+  model-provider: ollama
+  model: qwen2.5:7b
+
+subwriting-retrieval-model:
+  model-provider: ollama
+  model: qwen2.5:7b
+
+report-model:
+  model-provider: ollama
+  model: qwen2.5:7b
+
+chroma-embedding-model:
+  model-provider: ollama
+  model: bge-m3:latest
+
+cluster-embedding-model:
+  model-provider: ollama
+  model: bge-m3:latest
+
+# 各个模型提供商的API密钥和基础URL
+siliconflow:
+  api_key: SILICONFLOW_API_KEY
+  base_url: https://api.siliconflow.cn/v1
+
+openai:
+  api_key: OPENAI_API_KEY
+  base_url: https://api.openai.com/v1
+
+dashscope:
+  api_key: DASHSCOPE_API_KEY
+  base_url: https://dashscope.aliyuncs.com/compatible-mode/v1
+
+ark:
+  api_key: ARK_API_KEY
+  base_url: https://ark.cn-beijing.volces.com/api/v3
+
+ollama:
+  api_key: local-ollama
+  base_url: http://localhost:11434/v1
